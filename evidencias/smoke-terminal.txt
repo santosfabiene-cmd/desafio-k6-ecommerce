@@ -1,0 +1,105 @@
+
+
+  █ THRESHOLDS 
+
+    busca_duracao
+    ✓ 'avg<=400' avg=51.95ms
+
+    busca_erros_5xx
+    ✓ 'rate<=0.01' rate=0.00%
+
+    busca_status_inesperado
+    ✓ 'rate==0' rate=0.00%
+
+    cadastro_duracao
+    ✓ 'avg<=400' avg=14.15ms
+
+    cadastro_erros_5xx
+    ✓ 'rate<=0.01' rate=0.00%
+
+    cadastro_status_inesperado
+    ✓ 'rate==0' rate=0.00%
+
+    checks{check:GET /auth/me retorna JSON válido no sucesso}
+    ✓ 'rate==1' rate=100.00%
+
+    checks{check:GET /orders retorna JSON válido no sucesso}
+    ✓ 'rate==1' rate=100.00%
+
+    checks{check:GET /search/products retorna JSON válido no sucesso}
+    ✓ 'rate==1' rate=100.00%
+
+    checks{check:POST /auth/register retorna JSON válido no sucesso}
+    ✓ 'rate==1' rate=100.00%
+
+    dropped_iterations
+    ✓ 'count==0' count=0
+
+    pedidos_duracao
+    ✓ 'avg<=400' avg=51.45ms
+
+    pedidos_erros_5xx
+    ✓ 'rate<=0.01' rate=0.00%
+
+    pedidos_status_inesperado
+    ✓ 'rate==0' rate=0.00%
+
+    perfil_duracao
+    ✓ 'avg<=400' avg=1.32ms
+
+    perfil_erros_5xx
+    ✓ 'rate<=0.01' rate=0.00%
+
+    perfil_status_inesperado
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 145     6.039058/s
+    checks_succeeded...: 100.00% 145 out of 145
+    checks_failed......: 0.00%   0 out of 145
+
+    ✓ login retorna 200 e JWT
+    ✓ POST /auth/register responde 201
+    ✓ POST /auth/register retorna JSON válido no sucesso
+    ✓ GET /auth/me responde 200
+    ✓ GET /auth/me retorna JSON válido no sucesso
+    ✓ GET /search/products responde 200
+    ✓ GET /search/products retorna JSON válido no sucesso
+    ✓ GET /orders responde 200
+    ✓ GET /orders retorna JSON válido no sucesso
+
+    CUSTOM
+    busca_duracao..................: avg=51.95ms  min=50.73ms  med=52.02ms max=54.28ms p(90)=52.72ms p(95)=52.81ms
+    busca_erros_5xx................: 0.00% 0 out of 22
+    busca_status_inesperado........: 0.00% 0 out of 22
+    cadastro_duracao...............: avg=14.15ms  min=13.25ms  med=13.88ms max=16.52ms p(90)=15.04ms p(95)=15.58ms
+    cadastro_erros_5xx.............: 0.00% 0 out of 14
+    cadastro_status_inesperado.....: 0.00% 0 out of 14
+    pedidos_duracao................: avg=51.45ms  min=50.24ms  med=51.46ms max=52.3ms  p(90)=52.05ms p(95)=52.09ms
+    pedidos_erros_5xx..............: 0.00% 0 out of 22
+    pedidos_status_inesperado......: 0.00% 0 out of 22
+    perfil_duracao.................: avg=1.32ms   min=403.28µs med=1.13ms  max=3.38ms  p(90)=2.27ms  p(95)=2.81ms 
+    perfil_erros_5xx...............: 0.00% 0 out of 14
+    perfil_status_inesperado.......: 0.00% 0 out of 14
+
+    HTTP
+    http_req_duration..............: avg=34.24ms  min=403.28µs med=51.01ms max=54.28ms p(90)=52.17ms p(95)=52.39ms
+      { expected_response:true }...: avg=34.24ms  min=403.28µs med=51.01ms max=54.28ms p(90)=52.17ms p(95)=52.39ms
+    http_req_failed................: 0.00% 0 out of 73
+    http_reqs......................: 73    3.040353/s
+
+    EXECUTION
+    dropped_iterations.............: 0     0/s
+    iteration_duration.............: avg=427.54ms min=51.37ms  med=53.26ms max=1.01s   p(90)=1.01s   p(95)=1.01s  
+    iterations.....................: 36    1.499352/s
+    vus............................: 0     min=0       max=2
+    vus_max........................: 4     min=4       max=4
+
+    NETWORK
+    data_received..................: 42 kB 1.7 kB/s
+    data_sent......................: 17 kB 698 B/s
+
+
+

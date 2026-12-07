@@ -1,0 +1,5 @@
+[
+  { "q": "notebook", "page": 1, "limit": 10 },
+  { "q": "monitor", "page": 1, "limit": 5 },
+  { "q": "mouse", "page": 1, "limit": 15 }
+]
